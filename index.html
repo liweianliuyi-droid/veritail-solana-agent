@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriTail — Official 2m19s Hackathon Demo Video</title>
+  <style>
+    body { margin: 0; background: #05080f; color: #e6edf7; font-family: system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 32px 16px; box-sizing: border-box; }
+    .wrap { max-width: 1120px; width: 100%; }
+    .hdr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.35); color: #34d399; font-family: monospace; font-size: 12px; }
+    h1 { margin: 6px 0 0; font-size: 22px; color: #fff; }
+    .btn { padding: 9px 16px; border-radius: 10px; background: #10b981; color: #04130e; font-weight: 700; font-size: 13px; text-decoration: none; }
+    video { width: 100%; border-radius: 16px; border: 1px solid #1e293b; box-shadow: 0 24px 64px rgba(0,0,0,0.75); background: #000; }
+    .chapters { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .ch { padding: 10px 14px; border-radius: 10px; background: #0a0f1a; border: 1px solid #1e293b; cursor: pointer; font-size: 12.5px; color: #cbd5e1; transition: border-color 0.15s; }
+    .ch:hover { border-color: #10b981; color: #fff; }
+    .ch strong { color: #34d399; font-family: monospace; display: block; margin-bottom: 2px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hdr">
+      <div>
+        <span class="badge">COINGECKO API × SUPERTEAM "LONG TAIL" HACKATHON · AI AGENTS TRACK</span>
+        <h1>VeriTail — Grounded Solana Long-Tail Agent &amp; MCP Server (2:19 Demo)</h1>
+      </div>
+      <a class="btn" href="https://github.com/liweianliuyi-droid/veritail-solana-agent" target="_blank">View GitHub Repository →</a>
+    </div>
+    <video id="player" controls playsinline preload="metadata" src="./veritail_demo.mp4"></video>
+    <div class="chapters">
+      <div class="ch" onclick="seek(3.5)"><strong>00:03 · Scene 1</strong>Zero-Hallucination Evidence Ledger &amp; L1 Slot Receipts</div>
+      <div class="ch" onclick="seek(25.5)"><strong>00:25 · Scene 2</strong>1H CoinGecko OHLCV &amp; Jupiter TWAP Slippage Simulation</div>
+      <div class="ch" onclick="seek(43.2)"><strong>00:43 · Scene 3</strong>POPCAT Multi-DEX Pool Fragmentation Audit</div>
+      <div class="ch" onclick="seek(80.0)"><strong>01:20 · Scene 4</strong>Natural-Language Megafilter Anomaly Radar</div>
+      <div class="ch" onclick="seek(101.0)"><strong>01:41 · Scene 5</strong>Wallet &amp; Squads Treasury Realizable NAV Stress-Test</div>
+      <div class="ch" onclick="seek(121.0)"><strong>02:01 · Scene 6</strong>Streamable HTTP &amp; Stdio MCP Server</div>
+    </div>
+  </div>
+  <script>
+    function seek(t) { const v = document.getElementById('player'); v.currentTime = t; v.play(); }
+  </script>
+</body>
+</html>
