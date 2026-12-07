@@ -288,10 +288,16 @@ export default function VeriTailTerminal() {
           </div>
 
           <div className="flex items-center gap-2.5">
-            <div className="hidden lg:flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-800 bg-slate-900/70 text-[11px] font-mono text-slate-300">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              {cgKey.trim() ? "CoinGecko Analyst Pro" : "CoinGecko Live Onchain"} · Solana Mainnet
-            </div>
+            <a
+              href="https://www.coingecko.com/en/api"
+              target="_blank"
+              rel="noreferrer"
+              className="hidden lg:flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-lime-500/30 bg-lime-500/10 hover:bg-lime-500/15 text-[11px] font-mono text-lime-300 transition"
+              title="Market & Onchain DEX Data Powered by CoinGecko API"
+            >
+              <span className="w-2 h-2 rounded-full bg-lime-400 animate-pulse" />
+              Data powered by CoinGecko API
+            </a>
 
             <button
               type="button"
@@ -1324,9 +1330,18 @@ export default function VeriTailTerminal() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800/80 py-4 px-6 text-center text-[11px] font-mono text-slate-500">
-        VeriTail · Built for CoinGecko API × Superteam &ldquo;Long Tail&rdquo; Solana Hackathon ·
-        100% Evidence-Ledger Grounded Agent + MCP Server
+      <footer className="border-t border-slate-800/80 py-4 px-6 flex flex-wrap items-center justify-between gap-2 max-w-[1440px] w-full mx-auto text-[11px] font-mono text-slate-400">
+        <span>
+          VeriTail · Built on Solana for CoinGecko API × Superteam &ldquo;Long Tail&rdquo; Hackathon
+        </span>
+        <a
+          href="https://www.coingecko.com/en/api"
+          target="_blank"
+          rel="noreferrer"
+          className="text-lime-300 hover:text-lime-200 underline underline-offset-2"
+        >
+          Market &amp; Onchain Data powered by CoinGecko API
+        </a>
       </footer>
     </div>
   );
