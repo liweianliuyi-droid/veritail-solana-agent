@@ -3,6 +3,10 @@
 > **Built for the CoinGecko API × Superteam "Long Tail" Hackathon (`AI Agents` Track)**  
 > **Zero Hallucination by Architecture:** Every price, DEX liquidity reserve, holder concentration percentage, Solana L1 authority flag, and Jupiter slippage metric emitted by VeriTail is cryptographically/structurally bound to an inspectable live API Evidence Receipt (`[cg_*]`, `[sol_l1_*]`, `[jup_v1_*]`).
 
+### 🎬 Official 2m19s Product Demo Video (1440×900 + Voiceover)
+- **Watch Instant Web Player (Loom-style HTML5 Stream):** **[https://liweianliuyi-droid.github.io/veritail-solana-agent/](https://liweianliuyi-droid.github.io/veritail-solana-agent/)**
+- **Direct MP4 / GitHub Release `v1.0.0`:** **[https://github.com/liweianliuyi-droid/veritail-solana-agent/releases/tag/v1.0.0](https://github.com/liweianliuyi-droid/veritail-solana-agent/releases/tag/v1.0.0)**
+
 ---
 
 ## Why VeriTail?
