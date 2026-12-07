@@ -174,8 +174,10 @@ export function EvidenceInspector({
                       <div className="text-[11px] text-slate-300 truncate">{f.label}</div>
                       <div className="text-[10px] font-mono text-slate-500 truncate">{f.path}</div>
                     </div>
-                    <span className="font-mono text-[11px] text-emerald-300 shrink-0 tabular-nums">
-                      {String(f.value ?? "null")}
+                    <span className="font-mono text-[11px] text-emerald-300 shrink-0 tabular-nums max-w-[170px] truncate">
+                      {typeof f.value === "string" && /^\d+\.\d{7,}$/.test(f.value)
+                        ? Number(f.value).toFixed(4)
+                        : String(f.value ?? "null")}
                     </span>
                   </div>
                 ))}

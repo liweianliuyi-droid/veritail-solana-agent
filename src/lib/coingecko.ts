@@ -120,7 +120,7 @@ interface CachedOnchainEntry {
 }
 
 const GLOBAL_CG_CACHE = new Map<string, CachedOnchainEntry>();
-const CACHE_TTL_MS = 90_000;
+const CACHE_TTL_MS = 300_000;
 
 const sleep = (ms: number) => new Promise((res) => setTimeout(res, ms));
 
@@ -222,17 +222,17 @@ export class CoinGeckoClient {
 
     let lastError: Error | null = null;
     for (const attempt of attempts) {
-      for (let retry = 0; retry < 3; retry++) {
+      for (let retry = 0; retry < 4; retry++) {
         const t0 = Date.now();
         try {
           const resp = await fetch(attempt.url, {
             headers: attempt.headers,
             cache: "no-store",
-            signal: AbortSignal.timeout(10000),
+            signal: AbortSignal.timeout(12000),
           });
           const latencyMs = Date.now() - t0;
-          if (resp.status === 429 && retry < 2) {
-            await sleep(1150 * (retry + 1));
+          if (resp.status === 429 && retry < 3) {
+            await sleep(2200 * (retry + 1));
             continue;
           }
           if (!resp.ok) {
